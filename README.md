@@ -13,13 +13,13 @@
 
 ### 💻 Desenvolvimento
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,java" />
 </p>
 
 ### 🗄️ Bancos de dados
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
@@ -38,19 +38,25 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MateusAnselmogt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
 
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusAnselmogt&layout=compact&theme=tokyonight&hide_border=true"/>
-
 </div>
+
+---
+
+## 🐍 Minhas contribuições
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MateusAnselmogt/MateusAnselmogt/output/github-contribution-grid-snake.svg" alt="Animação da cobrinha das contribuições do GitHub"/>
+</p>
 
 ---
 
 ## 📫 Onde me encontrar
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/mateusanselmo/" target="_blank">
+<p align="center">
+  <a href="https://www.linkedin.com/in/mateusanselmo/">
     <img src="https://img.shields.io/badge/LinkedIn-Mateus_Anselmo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
